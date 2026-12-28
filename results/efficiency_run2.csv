@@ -1,0 +1,12 @@
+method,params,GFLOPs,enhancer_ms,end_to_end_ms,device
+YOLO11n only,2591985,6.383,30.74,,GPU
+zerodce,79416,64.881,31.13,39.04,GPU
+zerodcepp,10561,0.059,3.66,23.85,GPU
+ruas,3438,2.676,39.41,47.00,GPU
+sci,258,0.199,3.85,17.60,GPU
+pairlie,341767,279.341,127.76,135.75,GPU
+retinexformer,1605701,208.208,449.60,456.89,GPU
+DAZE,10561,0.516,6.04,18.16,GPU
+clahe,,,26.2,57.0,CPU (enhancer)
+lime,,,6332.7,6363.5,CPU (enhancer)
+enlightengan,,,1247.3,1278.0,CPU (enhancer)

@@ -1,0 +1,9 @@
+tag,enh,NIQE,std,n
+Input,none,4.238,0.690,366
+Zero-DCE++,zerodcepp,2.806,0.507,366
+SCI,sci,2.637,0.489,366
+CLAHE,clahe,3.189,0.526,366
+Retinexformer,retinexformer,3.481,0.606,366
+Zero-DCE++dagger(0.4),daze:../runs/daze/c1_zdcepp_dagger_lvl04/enhancer.pt,3.011,0.554,366
+DAZE (default weights),daze:../runs/daze/pilot_y11n/enhancer.pt,2.696,0.485,366
+DAZE,daze:../runs/daze/t4_lam10_lvl04/enhancer.pt,3.324,0.587,366

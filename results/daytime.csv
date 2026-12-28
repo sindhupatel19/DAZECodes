@@ -1,0 +1,9 @@
+tag,weights,enh,split,images,boxes,mAP50,mAP50-95,AP50_pedestrian,AP50_people,AP50_bicycle,AP50_car,AP50_van,AP50_truck,AP50_tricycle,AP50_awning-tricycle,AP50_bus,AP50_motor,AP50_others,seconds
+none,../weights/visdrone/yolo11n.pt,none,VD-Day,540,38149,30.52,17.28,30.47,26.61,8.93,70.12,33.89,27.76,19.33,12.57,41.50,34.04,,18
+none,../weights/visdrone/yolo11n.pt,none,VD-Night-Real,366,11630,21.74,11.66,21.51,8.79,10.18,42.03,17.83,21.16,34.63,15.13,29.78,16.40,,11
+Zero-DCE++ (always on),../weights/visdrone/yolo11n.pt,zerodcepp,VD-Day,540,38149,28.58,15.92,29.78,26.38,8.14,67.88,29.86,24.69,17.54,10.64,37.96,32.99,,19
+Zero-DCE++ (always on),../weights/visdrone/yolo11n.pt,zerodcepp,VD-Night-Real,366,11630,19.84,10.51,23.36,9.97,5.17,43.55,16.96,17.94,24.86,15.78,24.02,16.82,,14
+DAZE (always on),../weights/visdrone/yolo11n.pt,daze:../runs/daze/t4_lam10_lvl04/enhancer.pt,VD-Day,540,38149,29.34,16.39,30.32,26.46,8.59,68.69,31.18,25.90,18.61,11.73,38.36,33.52,,20
+DAZE (always on),../weights/visdrone/yolo11n.pt,daze:../runs/daze/t4_lam10_lvl04/enhancer.pt,VD-Night-Real,366,11630,22.84,12.26,23.06,9.61,13.73,43.26,17.95,21.54,34.51,19.28,28.29,17.22,,14
+DAZE + gating (0.35),../weights/visdrone/yolo11n.pt,daze:../runs/daze/t4_lam10_lvl04/enhancer.pt@gate=0.35,VD-Day,540,38149,30.48,17.27,30.39,26.43,8.95,70.09,33.84,27.74,19.27,12.59,41.50,33.98,,17
+DAZE + gating (0.35),../weights/visdrone/yolo11n.pt,daze:../runs/daze/t4_lam10_lvl04/enhancer.pt@gate=0.35,VD-Night-Real,366,11630,22.84,12.26,23.06,9.61,13.73,43.26,17.95,21.54,34.51,19.28,28.29,17.22,,11
